@@ -191,7 +191,7 @@ season,game_type,week,away_team,home_team,away_score,home_score
 2026,REG,13,CAR,MIN,17.0,30.0
 2026,REG,13,BUF,NE,24.0,26.0
 2026,REG,13,HOU,PIT,10.0,13.0
-2026,REG,13,DAL,SEA,,
+2026,REG,13,DAL,SEA,10.0,36.0
 2026,REG,14,MIN,NE,,
 2026,REG,14,TB,BAL,,
 2026,REG,14,NO,CAR,,
